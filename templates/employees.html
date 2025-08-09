@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <h2 class="text-center">Employees</h2>
+
+    <!-- Link to add a new employee -->
+    <div class="text-center mb-4">
+        <a href="{{ url_for('add_employee') }}" class="btn">Add New Employee</a>
+    </div>
+
+    <!-- Search Form -->
+    <form action="{{ url_for('view_employees') }}" method="GET" class="mb-4">
+        <div class="search-container text-center">
+            <input type="text" name="search" placeholder="Search by name or department" class="search-input">
+            <button type="submit" class="btn">Search</button>
+        </div>
+    </form>
+
+    <!-- Employee Table -->
+<div class="table-container">
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Department ID</th>
+                <th>Salary</th>  <!-- Add a column for Salary -->
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for employee in employees %}
+            <tr>
+                <td>{{ employee[0] }}</td>
+                <td>{{ employee[1] }}</td>
+                <td>{{ employee[2] }}</td>
+                <td>{{ employee[3] }}</td>
+                <td>{{ employee[4] }}</td>
+                <td>{{ employee[5] }}</td>
+                <td>{{ employee[6] }}</td>  <!-- Display salary if it's part of your query -->
+                <td>
+                    <a href="{{ url_for('update_employee', id=employee[0]) }}" class="edit-link">Edit</a>
+                    
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+</div>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <h2 class="text-center">Admin Dashboard</h2>
+    <div class="dashboard-stats text-center mb-4">
+        <p>Total Employees: <strong>{{ total_employees }}</strong></p>
+        <p>Total Departments: <strong>{{ total_departments }}</strong></p>
+        <p>Average Salary: <strong>{{ average_salary }}</strong></p>
+    </div>
+
+    <h3 class="text-center">Recent Employee Actions</h3>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Action</th>
+                <th>Employee ID</th>
+                <th>Timestamp</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for log in employee_logs %}
+            <tr>
+                <td>{{ log[1] }}</td>
+                <td>{{ log[2] }}</td>
+                <td>{{ log[3] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

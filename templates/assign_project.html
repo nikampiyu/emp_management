@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Assign Project to Employee</h2>
+<form method="POST" class="assign-form">
+    <label for="emp_id">Select Employee:</label>
+    <select id="emp_id" name="emp_id" required>
+        {% for employee in employees %}
+        <option value="{{ employee[0] }}">{{ employee[1] }} {{ employee[2] }}</option>
+        {% endfor %}
+    </select>
+    
+    <label for="project_id">Select Project:</label>
+    <select id="project_id" name="project_id" required>
+        {% for project in projects %}
+        <option value="{{ project[0] }}">{{ project[1] }}</option>
+        {% endfor %}
+    </select>
+    
+    <input type="submit" value="Assign Project" class="btn">
+</form>
+{% endblock %}

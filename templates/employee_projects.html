@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Employee Projects</h2>
+
+<!-- Form to assign a project to an employee -->
+<form action="{{ url_for('employee_projects.assign_employee') }}" method="POST" class="assign-form">
+    <label for="emp_id">Employee ID:</label>
+    <input type="text" id="emp_id" name="emp_id" required>
+    
+    <label for="project_id">Project ID:</label>
+    <input type="text" id="project_id" name="project_id" required>
+    
+    <button type="submit" class="btn">Assign Project</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Employee First Name</th>
+            <th>Employee Last Name</th>
+            <th>Project Name</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for ep in assignments %}
+        <tr>
+            <td>{{ ep[1] }}</td>  <!-- Employee First Name -->
+            <td>{{ ep[2] }}</td>  <!-- Employee Last Name -->
+            <td>{{ ep[3] if ep[3] else 'No Project Assigned' }}</td>  <!-- Project Name -->
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

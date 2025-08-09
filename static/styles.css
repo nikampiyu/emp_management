@@ -1,0 +1,414 @@
+/* styles.css */
+
+/* Existing styles remain unchanged... */
+
+* {
+    box-sizing: border-box; /* Ensure consistent box model */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4; /* Light gray background */
+    color: #333; /* Dark text color */
+}
+
+header {
+    background-color: #6f42c1; /* Violet color for header */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    position: relative; /* Allows for absolute positioning of nav */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+header h1 {
+    margin-bottom: 10px; /* Space between title and nav */
+    font-size: 2.5rem; /* Larger font size for the title */
+}
+
+nav {
+    position: absolute; /* Positioning nav elements */
+    top: 70px; /* Adjust according to the header height */
+    width: 100%; /* Full width */
+}
+
+nav a {
+    text-decoration: none;
+    color: white; /* White text color */
+    padding: 15px 20px; /* Padding around links */
+    transition: background-color 0.3s, color 0.3s; /* Smooth transitions */
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2); /* Light background on hover */
+    color: #f4f4f4; /* Slightly lighter text color on hover */
+}
+
+.content {
+    max-width: 800px; /* Limit the width of the content */
+    margin: 40px auto; /* Center the content */
+    padding: 20px; /* Padding around content */
+    background-color: white; /* White background for content */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow for content */
+}
+
+h2 {
+    margin-bottom: 20px; /* Space below headers */
+    color: #6f42c1; /* Violet color for headers */
+}
+
+table {
+    width: 100%; /* Full width */
+    border-collapse: collapse; /* Remove space between borders */
+}
+
+table th, table td {
+    padding: 15px; /* Padding in table cells */
+    text-align: left; /* Align text to the left */
+    border-bottom: 1px solid #ddd; /* Light gray border between rows */
+}
+
+table th {
+    background-color: #f4f4f4; /* Light gray for header */
+    font-weight: bold; /* Bold text for header */
+}
+
+table tr:hover {
+    background-color: rgba(111, 66, 193, 0.1); /* Light violet background on row hover */
+}
+
+/* Button Styles */
+button {
+    background-color: #6f42c1; /* Violet color for buttons */
+    color: white; /* White text */
+    border: none; /* No border */
+    border-radius: 5px; /* Slightly rounded corners */
+    padding: 10px 20px; /* Padding for button */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s, transform 0.2s; /* Smooth transitions */
+    font-size: 1rem; /* Font size */
+}
+
+button:hover {
+    background-color: #5a31a1; /* Darker violet on hover */
+    transform: translateY(-2px); /* Slight lift effect on hover */
+}
+
+button:active {
+    transform: translateY(0); /* Return to original position when clicked */
+}
+/* styles.css */
+
+.search-input {
+    padding: 10px; /* Padding inside the search input */
+    border: 1px solid #6f42c1; /* Violet border */
+    border-radius: 5px; /* Rounded corners */
+    width: 250px; /* Set a width for the input */
+    transition: border-color 0.3s; /* Smooth transition */
+}
+
+.search-input:focus {
+    border-color: #5a31a1; /* Darker border on focus */
+    outline: none; /* Remove outline */
+}
+
+.table {
+    width: 100%; /* Full width */
+    border-collapse: collapse; /* Remove space between borders */
+}
+
+.table th, .table td {
+    padding: 15px; /* Padding in table cells */
+    text-align: left; /* Align text to the left */
+    border-bottom: 1px solid #ddd; /* Light gray border between rows */
+}
+
+.edit-link {
+    color: #6f42c1; /* Violet color for edit links */
+    text-decoration: none; /* Remove underline */
+    transition: color 0.3s; /* Smooth transition */
+}
+
+.edit-link:hover {
+    color: #5a31a1; /* Darker violet on hover */
+}
+/* styles.css */
+
+/* styles.css */
+
+/* Container for the content */
+.container {
+    max-width: 1200px; /* Set a maximum width for the container */
+    margin: 0 auto; /* Center the container */
+    padding: 20px; /* Add padding around the container */
+    background-color: #ffffff; /* White background for the container */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Center text alignment */
+.text-center {
+    text-align: center; /* Center the text */
+}
+
+/* Search input style */
+.search-input {
+    padding: 10px; /* Padding inside the search input */
+    border: 1px solid #6f42c1; /* Violet border */
+    border-radius: 5px; /* Rounded corners */
+    width: 250px; /* Set a width for the input */
+    transition: border-color 0.3s; /* Smooth transition */
+}
+
+/* Search button style */
+.btn {
+    background-color: #6f42c1; /* Violet background */
+    color: white; /* White text */
+    padding: 10px 15px; /* Padding for buttons */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition */
+    text-decoration: none; /* Remove underline from links */
+}
+
+/* Button hover effect */
+.btn:hover {
+    background-color: #5a31a1; /* Darker violet on hover */
+}
+
+/* Table styles */
+.table {
+    width: 100%; /* Full width */
+    border-collapse: collapse; /* Remove space between borders */
+    margin-top: 20px; /* Space above the table */
+}
+
+/* Table header and cell padding */
+.table th, .table td {
+    padding: 15px; /* Padding in table cells */
+    text-align: left; /* Align text to the left */
+    border-bottom: 1px solid #ddd; /* Light gray border between rows */
+}
+
+/* Table header styles */
+.table thead {
+    background-color: #6f42c1; /* Violet background for header */
+    color: #121111; /* White text for header */
+    font-weight: bold; /* Make header text bold */
+}
+
+/* Edit link style */
+.edit-link {
+    color: #6f42c1; /* Violet color for edit links */
+    text-decoration: none; /* Remove underline */
+    transition: color 0.3s; /* Smooth transition */
+}
+
+/* Edit link hover effect */
+.edit-link:hover {
+    color: #5a31a1; /* Darker violet on hover */
+}
+
+/* Prevent table from overflowing */
+.table-container {
+    overflow-x: auto; /* Allow horizontal scrolling if needed */
+}
+
+/* Hover effect for table rows */
+.table tbody tr:hover {
+    background-color: #f1f1f1; /* Light gray background on hover */
+}
+.form-container {
+    max-width: 500px; /* Set a max width for the form */
+    margin: 50px auto; /* Center the form */
+    padding: 20px; /* Add padding */
+    background-color: #fff; /* White background for the form */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.form-input {
+    width: 100%; /* Full width for inputs */
+    padding: 10px; /* Padding inside inputs */
+    margin-bottom: 15px; /* Space between inputs */
+    border: 1px solid #ced4da; /* Border color */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+}
+
+.form-input:focus {
+    border-color: #6f42c1; /* Change border color on focus */
+    outline: none; /* Remove default outline */
+    box-shadow: 0 0 5px rgba(111, 66, 193, 0.5); /* Add shadow effect */
+}
+
+.btn {
+    width: 100%; /* Full width for button */
+    padding: 10px; /* Padding inside button */
+    background-color: #6f42c1; /* Violet background */
+    color: white; /* White text */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s ease; /* Smooth background transition */
+}
+
+.btn:hover {
+    background-color: #5a34a5; /* Darker shade on hover */
+}
+.table-container {
+    background-color: #fff; /* White background for the table container */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    padding: 20px; /* Padding around the table */
+    margin: 20px 0; /* Margin above and below the container */
+}
+
+.table {
+    width: 100%; /* Full width for the table */
+    border-collapse: collapse; /* Collapse borders */
+}
+
+.table th {
+    background-color: #6f42c1; /* Violet background for header */
+    color: white; /* White text */
+    text-align: center; /* Centered text */
+    padding: 12px; /* Padding in header cells */
+}
+
+.table td {
+    text-align: center; /* Centered text for cells */
+    padding: 10px; /* Padding in cells */
+    border-bottom: 1px solid #dee2e6; /* Border for rows */
+}
+
+.table tbody tr:hover {
+    background-color: #f1f1f1; /* Light gray background on hover */
+}
+
+.table tbody tr:nth-child(odd) {
+    background-color: #f9f9f9; /* Light background for odd rows */
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #ffffff; /* White background for even rows */
+}
+
+.table th, .table td {
+    border: 1px solid #dee2e6; /* Border around cells */
+}
+
+
+.dashboard-stats p {
+    font-size: 1.2em; /* Increase font size for clarity */
+    margin: 10px 0; /* Margin between stats */
+}
+
+.table {
+    width: 100%; /* Full width for the table */
+    border-collapse: collapse; /* Collapse borders */
+    margin-top: 20px; /* Margin above the table */
+}
+
+.table th {
+    background-color: #6f42c1; /* Violet background for header */
+    color: white; /* White text */
+    text-align: center; /* Centered text */
+    padding: 12px; /* Padding in header cells */
+}
+
+.table td {
+    text-align: center; /* Centered text for cells */
+    padding: 10px; /* Padding in cells */
+    border-bottom: 1px solid #dee2e6; /* Border for rows */
+}
+
+.table tbody tr:hover {
+    background-color: #f1f1f1; /* Light gray background on hover */
+}
+
+.table tbody tr:nth-child(odd) {
+    background-color: #f9f9f9; /* Light background for odd rows */
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #ffffff; /* White background for even rows */
+}
+
+.table th, .table td {
+    border: 1px solid #dee2e6; /* Border around cells */
+}
+body {
+    background-color: #f9f9f9; /* Light background for contrast */
+    font-family: Arial, sans-serif; /* Clean font style */
+}
+
+h2 {
+    color: #6a5acd; /* Light violet color for headings */
+    text-align: center; /* Center align heading */
+}
+
+.project-form {
+    max-width: 400px; /* Limit form width */
+    margin: 0 auto; /* Center form */
+    padding: 20px; /* Add padding */
+    background-color: #ffffff; /* White background for form */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+label {
+    display: block; /* Make labels block elements */
+    margin-bottom: 8px; /* Space between label and input */
+    font-weight: bold; /* Bold labels */
+    color: #333; /* Darker text color for contrast */
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%; /* Full width inputs */
+    padding: 10px; /* Padding inside inputs */
+    margin-bottom: 20px; /* Space between inputs */
+    border: 1px solid #ddd; /* Light border */
+    border-radius: 4px; /* Rounded corners */
+    transition: border-color 0.3s; /* Smooth border transition */
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #6a5acd; /* Violet border on focus */
+    outline: none; /* Remove default outline */
+}
+
+.btn {
+    background-color: #6a5acd; /* Violet background for button */
+    color: white; /* White text color */
+    border: none; /* Remove border */
+    padding: 10px 20px; /* Padding for button */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor */
+    font-size: 16px; /* Larger font size */
+}
+
+.btn:hover {
+    background-color: #5b4cb1; /* Darker violet on hover */
+}
+
+.project-list {
+    list-style: none; /* Remove bullet points */
+    padding: 0; /* Remove padding */
+}
+
+.project-item {
+    padding: 10px; /* Padding for each project item */
+    border-bottom: 1px solid #ddd; /* Light border between items */
+}
+
+.project-item:last-child {
+    border-bottom: none; /* Remove border from last item */
+}

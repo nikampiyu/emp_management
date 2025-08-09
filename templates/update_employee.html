@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Update Employee</h2>
+<form method="POST">
+    <label>First Name:</label>
+    <input type="text" name="first_name" value="{{ employee[1] }}" required><br>
+    
+    <label>Last Name:</label>
+    <input type="text" name="last_name" value="{{ employee[2] }}" required><br>
+    
+    <label>Email:</label>
+    <input type="email" name="email" value="{{ employee[3] }}" required><br>
+    
+    <label>Phone:</label>
+    <input type="text" name="phone" value="{{ employee[4] }}" required><br>
+    
+    <label>Department ID:</label>
+    <input type="text" name="dept_id" value="{{ employee[5] }}" required><br>
+    
+    <label>Salary:</label> <!-- Added this field -->
+    <input type="number" name="salary" value="{{ employee[6] }}" required><br> <!-- Make sure to set the value to the current salary -->
+    
+    <input type="submit" value="Update Employee">
+</form>
+{% endblock %}

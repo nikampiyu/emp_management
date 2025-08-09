@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>Calculated Average Salaries</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Department Name</th>
+                <th>Average Salary</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for dept_name, avg_salary in results %}
+                <tr>
+                    <td>{{ dept_name }}</td>
+                    <td>{{ avg_salary if avg_salary is not none else 'N/A' }}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}
